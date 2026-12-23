@@ -1,0 +1,28 @@
+{
+  "scope": "synthetic template regression; not clinical accuracy",
+  "python": "3.12.12",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "arm",
+  "corpus_sha256": "b47d3176e55d85d2e865f2881470a0bcc7dd77b5c0cff1373c52fc7e8aa55540",
+  "timing": "single process, sequential batch; includes parsing and schema validation; no model load",
+  "results": {
+    "rules": {
+      "count": 500,
+      "exact_match": 1.0,
+      "field_f1": 1.0,
+      "errors": 0,
+      "median_ms": 0.019416678696870804,
+      "p95_ms": 0.03749970346689224,
+      "instructions_per_second": 42679.14691933709
+    },
+    "regex_baseline": {
+      "count": 500,
+      "exact_match": 0.034,
+      "field_f1": 0.04453592814371257,
+      "errors": 483,
+      "median_ms": 0.00045867636799812317,
+      "p95_ms": 0.0006668269634246826,
+      "instructions_per_second": 1497468.5079451855
+    }
+  }
+}

@@ -1,0 +1,20 @@
+site_name: sig-seq2seq
+site_description: Offline prescription instruction tooling — research release
+site_url: https://cnusrini.github.io/sig-seq2seq/
+repo_url: https://github.com/cnusrini/sig-seq2seq
+theme:
+  name: material
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+nav:
+  - Overview: index.md
+  - Architecture and status: architecture.md
+  - Schema: schema_reference.md
+  - Unit checks: ucum_safety_rules.md
+  - FHIR mapping: fhir_mapping.md
+  - Benchmarks: benchmarks.md
+  - API: api_reference.md

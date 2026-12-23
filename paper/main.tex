@@ -1,0 +1,58 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\title{sig-seq2seq: An Offline Foundation for Structured Prescription Instructions}
+\author{sig-seq2seq contributors}
+\date{Software overview draft, v0.1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a research software foundation for prescription instruction parsing:
+immutable schemas, conservative offline extraction, synthetic fixtures, unit
+checks, and strict FHIR Dosage mapping. Optional local seq2seq training and export
+adapters support future experiments. This release contains no clinically validated
+model weights and makes no clinical effectiveness claim.
+\end{abstract}
+\section{Design}
+Prescription instructions combine quantities, timing, conditional language, and
+ordered phases. The parser must distinguish unknown information from a valid
+quantity. Our Pydantic models reject inconsistent ranges and frequency pairs.
+The initial release uses a full-match rule grammar; unsupported clauses fail
+explicitly. An optional local byte-level seq2seq adapter provides a path toward
+ByT5 experiments\cite{byt5}; schema validation does not prove faithful extraction.
+Token-level constrained decoding and clinically evaluated weights are future work.
+\section{Unit assessment and interoperability}
+An explicit UCUM subset converts compatible mass quantities while retaining
+separate volume and count meanings\cite{ucum}. No concentration, product strength,
+or patient weight is inferred. Caller-supplied daily limits are checked per phase
+against a conservative administration-day ceiling. Missing context and bilateral
+site ambiguity remain unassessed. No finding establishes clinical safety.
+
+The FHIR mapper emits Dosage datatypes with ordered phases, ranges, timing, and
+version-specific conditional fields\cite{fhir4,fhir5}. Import rejects unsupported
+fields and conflicting choices, avoiding silent loss. It does not implement full
+resource or profile validation.
+\section{Evaluation and limitations}
+Fixtures are entirely synthetic, with parameter-composed labels independent of
+the parser. The 500-row corpus covers four finite template families. Exact phase
+match, nonempty field micro-F1, parsing latency, throughput, and environment are
+recorded. A deliberately narrow regex comparator demonstrates the runner; it is
+not representative of all rule systems. Repeated templates limit generalization
+claims. Figure~\ref{fig:results} shows measured software regression results, not
+clinical accuracy or neural performance.
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.78\linewidth]{figures/accuracy_vs_latency.png}
+\caption{Observed synthetic template regression; no clinical or neural claim.}
+\label{fig:results}
+\end{figure}
+
+Fast offline tests cover rejection behavior, conversion boundaries, phase ordering,
+CLI errors, and FHIR round trips. Optional ML dependencies require separate smoke
+and parity testing. Drug monographs, weight-based pediatric dosing, validated
+clinical evaluation, and model publication remain future work. The accompanying
+Markdown overview gives the fuller scope and evaluation methodology.
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

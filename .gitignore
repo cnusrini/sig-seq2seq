@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local model and benchmark artifacts
+checkpoints/
+onnx-output/
+benchmark-run.json
+.DS_Store
+._*
