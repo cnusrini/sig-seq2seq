@@ -16,7 +16,7 @@ dependencies = ["pydantic>=2.7,<3", "typer>=0.12,<1"]
 plot = ["matplotlib>=3.8"]
 neural = ["torch>=2.8,<2.9", "transformers>=4.46,<4.54", "accelerate>=0.34"]
 onnx = ["torch>=2.8,<2.9", "optimum[onnxruntime]>=1.27,<2", "onnxruntime>=1.19", "onnx>=1.16"]
-dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.9", "mypy>=1.14", "build>=1.2", "mkdocs-material>=9", "mkdocstrings[python]>=0.27"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.9", "mypy>=1.14", "build>=1.2", "mkdocs-material>=9", "mkdocstrings[python]>=0.27", "pymdown-extensions<11; python_version < '3.11'"]
 
 [project.scripts]
 sig-seq2seq = "sig_seq2seq.cli:app"

@@ -1,11 +1,11 @@
 # `sig-seq2seq` — Detailed Software Requirements & Architecture Specification
 
-**Package Name:** `sig-seq2seq`  
-**Repository:** `cnusrini/sig-seq2seq`  
-**Version Target:** `v0.1.0` (Initial Public Release)  
-**Primary Domain:** Clinical Natural Language Processing / Medication Safety / Neuro-Symbolic Verification  
-**Runtime Stack:** Python 3.10–3.12, PyTorch, Hugging Face Transformers (`ByT5` / `T5`), ONNX Runtime, Pydantic v2, Pint / UCUM Rules, Typer  
-**License:** Apache License 2.0 (`SPDX-License-Identifier: Apache-2.0`)  
+**Package Name:** `sig-seq2seq`\
+**Repository:** `cnusrini/sig-seq2seq`\
+**Version Target:** `v0.1.0` (Initial Public Release)\
+**Primary Domain:** Clinical Natural Language Processing / Medication Safety / Neuro-Symbolic Verification\
+**Runtime Stack:** Python 3.10–3.12, PyTorch, Hugging Face Transformers (`ByT5` / `T5`), ONNX Runtime, Pydantic v2, Pint / UCUM Rules, Typer\
+**License:** Apache License 2.0 (`SPDX-License-Identifier: Apache-2.0`)\
 **Repository Visibility:** **Public**
 
 ---

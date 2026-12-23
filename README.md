@@ -90,6 +90,7 @@ tracks implemented and deferred requirements. The `<10 ms` neural CPU target has
 not been established. Synthetic template results are software regression evidence,
 not clinical accuracy or comparison with LLMs. See [benchmarks](docs/benchmarks.md).
 
+Read the [online documentation](https://cnusrini.github.io/sig-seq2seq/).
 Documentation source lives in `docs/`. The Pages workflow deploys when GitHub Pages
 is configured to use GitHub Actions. Training, export, hosted demos, Hub weights,
 PyPI publication, manuscript submission, and archival DOI need separate validation
