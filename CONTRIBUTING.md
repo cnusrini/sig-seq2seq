@@ -1,5 +1,15 @@
 # Contributing
 
+## Branch workflow
+
+Develop on a feature branch (initially `feature/development`), validate the change,
+then merge the feature branch into `dev`. Use `dev` as the integration branch.
+Do not develop directly on `dev` or `main`. The repository owner reviews and
+merges `dev` into `main`; contributors and agents must leave that merge to the
+owner unless explicitly instructed otherwise.
+
+## Development checks
+
 Use Python 3.10–3.12 and a virtual environment. Install with
 `python -m pip install -e '.[dev]'`. Run `pytest`, `ruff check .`,
 `ruff format --check .`, `mypy --strict src/sig_seq2seq`, `python -m build`,
