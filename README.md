@@ -198,3 +198,7 @@ PyPI publication, manuscript submission, and archival DOI need separate validati
 and release work; none is implied by this source release.
 
 Contributions: [CONTRIBUTING.md](CONTRIBUTING.md). License: [Apache-2.0](LICENSE).
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.

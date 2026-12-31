@@ -37,3 +37,7 @@ validation. Small documentation, fixture, and grammar contributions are welcome.
 
 Open a pull request describing the concrete behavior change, acceptance tests,
 and any remaining unsupported inputs. Contributions are licensed Apache-2.0.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
